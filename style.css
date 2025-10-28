@@ -1,0 +1,86 @@
+/* ==== Gojo Themed Calculator ==== */
+body {
+    background-image: url('Gojo.jpg');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    font-family: 'Poppins', sans-serif;
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ==== Calculator Box ==== */
+.calculator {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(12px);
+    border-radius: 20px;
+    box-shadow: 0 0 25px rgba(0, 180, 255, 0.6);
+    padding: 25px;
+    width: 280px;
+    text-align: center;
+    color: #fff;
+}
+
+/* ==== Display Fields ==== */
+#show, #outputm {
+    width: 90%;
+    height: 45px;
+    margin: 6px 0;
+    font-size: 20px;
+    text-align: right;
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    padding: 5px 10px;
+    background: rgba(255, 255, 255, 0.85);
+    box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+/* ==== Buttons ==== */
+input[type=button], button {
+    width: 55px;
+    height: 55px;
+    margin: 6px;
+    font-size: 20px;
+    border: none;
+    border-radius: 12px;
+    background: rgba(0, 0, 0, 0.35);
+    color: #ffffff;
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+    box-shadow: 0 4px 15px rgba(0, 180, 255, 0.3);
+}
+
+/* Hover Glow Effect */
+input[type=button]:hover, button:hover {
+    background: rgba(0, 180, 255, 0.5);
+    box-shadow: 0 0 15px rgba(0, 200, 255, 0.8);
+    transform: scale(1.05);
+}
+
+/* Special Buttons */
+#dot {
+    background: #ff7675;
+    box-shadow: 0 4px 10px rgba(255, 118, 117, 0.5);
+}
+#dot:hover {
+    background: #ff4d4d;
+    box-shadow: 0 0 15px #ff4d4d;
+}
+
+#result {
+    background: #00b894;
+    box-shadow: 0 4px 10px rgba(0, 184, 148, 0.6);
+}
+#result:hover {
+    background: #00d8a3;
+    box-shadow: 0 0 15px #00ffcc;
+}
+
+/* Optional: make the layout more centered */
+#arrange {
+    margin: 0 auto;
+}

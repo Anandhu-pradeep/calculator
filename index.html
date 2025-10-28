@@ -1,0 +1,41 @@
+<!doctype html>
+<html>
+    <head>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <center>
+            <br><br><br><br><br><br><br>
+            <input type="text" disabled id="show"><br>
+            <input type="text" disabled id="outputm"><br><br>
+            <table border="0" id="arrange">
+                <tr>
+                    <td><input type="button" value=1 id="a" onclick="a()" ></td>
+                    <td><input type="button" value=2 id="b" onclick="b()" ></td>
+                    <td><input type="button" value=3 id="c" onclick="c()" ></td>
+                    <td><input type="button" value=* id="mul" onclick="mul()" ></td>
+                </tr>
+                <tr>
+                    <td><input type="button" value=4 id="d" onclick="d()" ></td>
+                    <td><input type="button" value=5 id="e" onclick="e()" ></td>
+                    <td><input type="button" value=6 id="f" onclick="f()" ></td>
+                    <td><input type="button" value=- id="sub" onclick="sub()" ></td>
+                </tr>
+                <tr>
+                    <td><input type="button" value=7 id="g" onclick="g()" ></td>
+                    <td><input type="button" value=8 id="h" onclick="h()" ></td>
+                    <td><input type="button" value=9 id="i" onclick="i()" ></td>
+                    <td><input type="button" value=+ id="add" onclick="add()" ></td>
+                </tr>
+                <tr>
+                    <td><button type="reset" id="dot" onclick="reset()" >AC</td>
+                    <td><input type="button" value=0 id="j" onclick="j()" ></td>
+                    <td><input type="button" value=/ id="div" onclick="div()" ></td>
+                    <td><button type="submit" id="result" onclick="result()" >=</td>
+                </tr>
+
+            </table>
+        </center>
+        <script src="java.js"></script>
+    </body>
+</html>
